@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="4dp"
+    android:background="@drawable/bg_device_row"
+    android:orientation="vertical"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="6dp">
+
+    <!-- Nome + tipo + proximidade -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/proximityDot"
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:background="@drawable/bg_proximity_dot" />
+
+        <TextView
+            android:id="@+id/tvName"
+            style="@style/TextBleRadarDeviceName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textSize="12sp"
+            tools:text="[TV] Samsung 7 Series" />
+
+        <TextView
+            android:id="@+id/tvKind"
+            style="@style/TextBleRadarMono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_badge_kind"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="1dp"
+            android:textColor="@color/cyan"
+            android:textSize="8sp"
+            android:visibility="gone"
+            tools:text="TV"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tvProximity"
+            style="@style/TextBleRadarMono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_badge_near"
+            android:paddingHorizontal="5dp"
+            android:paddingVertical="1dp"
+            android:textSize="8sp"
+            tools:text="Perto · 2.1 m" />
+    </LinearLayout>
+
+    <!-- MAC + detalhe numa linha -->
+    <TextView
+        android:id="@+id/tvAddress"
+        style="@style/TextBleRadarMono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="9sp"
+        tools:text="AA:BB:CC:DD:EE:FF" />
+
+    <TextView
+        android:id="@+id/tvDetail"
+        style="@style/TextBleRadarMono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/lime_dim"
+        android:textSize="9sp"
+        tools:text="Samsung · Continuity" />
+
+    <!-- RSSI compacto + barra -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvRssiRaw"
+            style="@style/TextBleRadarMono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/paper"
+            android:textSize="10sp"
+            tools:text="-55" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/ibm_plex_mono_regular"
+            android:paddingHorizontal="4dp"
+            android:text="/"
+            android:textColor="@color/mist"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/tvRssiSmooth"
+            style="@style/TextBleRadarMono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/cyan"
+            android:textSize="10sp"
+            tools:text="-57" />
+
+        <ProgressBar
+            android:id="@+id/rssiBar"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="5dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:max="100"
+            android:progress="60"
+            android:progressDrawable="@drawable/bg_rssi_progress" />
+    </LinearLayout>
+
+    <!-- Parear -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvConnection"
+            style="@style/TextBleRadarMono"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textSize="9sp"
+            tools:text="Não pareado" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConnect"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/pair"
+            android:textAllCaps="false"
+            android:textColor="@color/ink"
+            android:textSize="10sp"
+            app:backgroundTint="@color/lime"
+            app:cornerRadius="6dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDisconnect"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:layout_marginStart="4dp"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/unpair"
+            android:textAllCaps="false"
+            android:textColor="@color/paper"
+            android:textSize="10sp"
+            app:backgroundTint="@color/danger"
+            app:cornerRadius="6dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/controlsPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        tools:visibility="gone">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnServices"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="26dp"
+            android:fontFamily="@font/space_grotesk_medium"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/ctrl_services"
+            android:textAllCaps="false"
+            android:textColor="@color/cyan"
+            android:textSize="9sp"
+            app:cornerRadius="6dp"
+            app:strokeColor="@color/cyan" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBattery"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="26dp"
+            android:layout_marginStart="4dp"
+            android:fontFamily="@font/space_grotesk_medium"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/ctrl_battery"
+            android:textAllCaps="false"
+            android:textColor="@color/lime"
+            android:textSize="9sp"
+            app:cornerRadius="6dp"
+            app:strokeColor="@color/lime" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRssi"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="26dp"
+            android:layout_marginStart="4dp"
+            android:fontFamily="@font/space_grotesk_medium"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/ctrl_rssi"
+            android:textAllCaps="false"
+            android:textColor="@color/amber"
+            android:textSize="9sp"
+            app:cornerRadius="6dp"
+            app:strokeColor="@color/amber" />
+    </LinearLayout>
+
+</LinearLayout>

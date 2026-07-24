@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BleRadar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lime</item>
+        <item name="colorPrimaryVariant">@color/ink_elevated</item>
+        <item name="colorOnPrimary">@color/ink</item>
+        <item name="colorSecondary">@color/cyan</item>
+        <item name="android:statusBarColor">@color/ink</item>
+        <item name="android:navigationBarColor">@color/ink</item>
+        <item name="android:windowBackground">@drawable/bg_app</item>
+        <item name="android:textColorPrimary">@color/paper</item>
+        <item name="android:textColorSecondary">@color/mist</item>
+        <item name="materialButtonStyle">@style/Widget.BleRadar.Button</item>
+        <!-- Android 15+: evita desenhar sob status/nav bar no smartphone -->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <style name="Widget.BleRadar.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:fontFamily">@font/space_grotesk_bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="backgroundTint">@color/lime</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingLeft">18dp</item>
+        <item name="android:paddingRight">18dp</item>
+    </style>
+
+    <style name="TextBleRadarBrand" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">@font/space_grotesk_bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/paper</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextBleRadarStatus" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">@font/ibm_plex_mono_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/cyan</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+
+    <style name="TextBleRadarSection" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">@font/space_grotesk_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/mist</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextBleRadarDeviceName" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">@font/space_grotesk_bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/paper</item>
+    </style>
+
+    <style name="TextBleRadarMono" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">@font/ibm_plex_mono_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/mist</item>
+    </style>
+</resources>

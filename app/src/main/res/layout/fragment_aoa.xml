@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        style="@style/TextBleRadarSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/aoa_title" />
+
+    <TextView
+        android:id="@+id/tvHwStatus"
+        style="@style/TextBleRadarMono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/amber"
+        android:textSize="11sp"
+        tools:text="CTE/AoA nativo: não disponível" />
+
+    <TextView
+        style="@style/TextBleRadarMono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/aoa_desc"
+        android:textColor="@color/mist"
+        android:textSize="11sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/start_scan" />
+
+        <TextView
+            android:id="@+id/tvHeading"
+            style="@style/TextBleRadarMono"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:textColor="@color/cyan"
+            android:textSize="12sp"
+            tools:text="heading 42°" />
+    </LinearLayout>
+
+    <com.example.bleradar.ui.AnglePlotView
+        android:id="@+id/anglePlot"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_panel" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAngles"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_panel"
+        android:padding="8dp" />
+</LinearLayout>

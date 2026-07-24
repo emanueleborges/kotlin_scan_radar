@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        style="@style/TextBleRadarSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/mqtt_title" />
+
+    <TextView
+        style="@style/TextBleRadarMono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/mqtt_desc"
+        android:textColor="@color/mist"
+        android:textSize="11sp" />
+
+    <EditText
+        android:id="@+id/etBroker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/ibm_plex_mono_regular"
+        android:hint="@string/mqtt_broker_hint"
+        android:inputType="textUri"
+        android:text="tcp://broker.hivemq.com:1883"
+        android:textColor="@color/paper"
+        android:textColorHint="@color/lime_dim"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etRoom"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ibm_plex_mono_regular"
+        android:hint="@string/mqtt_room_hint"
+        android:inputType="text"
+        android:text="sala-A"
+        android:textColor="@color/paper"
+        android:textColorHint="@color/lime_dim"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etScannerId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/ibm_plex_mono_regular"
+        android:hint="@string/mqtt_scanner_hint"
+        android:inputType="text"
+        android:text="pi-1"
+        android:textColor="@color/paper"
+        android:textColorHint="@color/lime_dim"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnConnect"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/mqtt_connect" />
+
+        <Button
+            android:id="@+id/btnPublish"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:enabled="false"
+            android:text="@string/mqtt_publish_scan" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvMqttStatus"
+        style="@style/TextBleRadarMono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/cyan"
+        android:textSize="11sp"
+        tools:text="desconectado" />
+
+    <com.example.bleradar.ui.RoomMapView
+        android:id="@+id/roomMap"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_panel" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRooms"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_panel"
+        android:padding="8dp" />
+</LinearLayout>

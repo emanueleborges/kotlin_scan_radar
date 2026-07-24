@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BleRadar</string>
+    <string name="start_scan">Iniciar scan</string>
+    <string name="stop_scan">Parar scan</string>
+    <string name="devices_title">Dispositivos BLE</string>
+    <string name="page_prev">‹ Ant</string>
+    <string name="page_next">Próx ›</string>
+    <string name="page_label">%1$d–%2$d / %3$d</string>
+    <string name="page_info">pág. %1$d/%2$d</string>
+    <string name="bt_disabled">Bluetooth desligado. Ligue o Bluetooth e tente novamente.</string>
+    <string name="permission_needed">Permissões de Bluetooth e localização são necessárias para listar nomes dos devices.</string>
+    <string name="location_needed">Ative a Localização do sistema para o scan BLE listar dispositivos.</string>
+    <string name="scan_listing_all">Escaneando todos os dispositivos BLE…</string>
+    <string name="scanning">ESCANEANDO</string>
+    <string name="idle">PARADO</string>
+    <string name="device_count">%d detectados</string>
+    <string name="brand_subtitle">scan · nomes · radar</string>
+    <string name="brand_subtitle_tabs">5 técnicas de localização</string>
+    <string name="local_device">Este aparelho: %1$s (anunciando)</string>
+    <string name="local_device_off">Este aparelho: %1$s</string>
+    <string name="pair">Parear</string>
+    <string name="unpair">Desparear</string>
+    <string name="pairing">Pareando…</string>
+    <string name="paired_toast">Pareado: %1$s ↔ %2$s</string>
+    <string name="unpaired_toast">Despareado de %1$s</string>
+    <string name="pair_failed">Falha no pareamento: %1$s</string>
+    <string name="pair_hint">O outro device precisa aceitar o pareamento (diálogo do sistema)</string>
+    <string name="pair_started">Iniciando pareamento entre %1$s e %2$s…</string>
+    <string name="unnamed_hint">Sem nome no anúncio BLE (comum em TVs, beacons e MACs aleatórios)</string>
+    <string name="ctrl_services">Serviços</string>
+    <string name="ctrl_battery">Bateria</string>
+    <string name="ctrl_rssi">RSSI</string>
+    <string name="services_title">Serviços GATT</string>
+    <string name="battery_result">Bateria: %1$d%%</string>
+    <string name="pair_first">Pareie o device antes de usar os controles</string>
+    <string name="gyro_missing">Sem giroscópio neste aparelho — radar usa ângulo provisório (só RSSI no raio)</string>
+    <string name="gyro_scan_hint">Gire o aparelho em círculo: o pico de RSSI marca a direção de cada device</string>
+    <string name="gyro_manual_hint">Pi sem IMU: arraste no radar para girar o heading e mapear direção pelo RSSI</string>
+    <string name="scan_long_range">Long Range</string>
+    <string name="scan_far_only">Só distantes</string>
+    <string name="scan_long_range_on">Long Range ON — ouvindo 1M/2M/Coded PHY</string>
+    <string name="scan_long_range_off">Scan normal (legacy)</string>
+    <string name="scan_long_range_restart">Reiniciando scan em modo Long Range…</string>
+    <string name="scan_long_range_fallback">Long Range falhou neste rádio — voltando ao scan normal</string>
+
+    <string name="tab_rssi">RSSI</string>
+    <string name="tab_aoa">AoA</string>
+    <string name="tab_uwb">UWB</string>
+    <string name="tab_coded">Coded</string>
+    <string name="tab_mqtt">MQTT</string>
+
+    <string name="aoa_title">BLE AoA / AoD (Direction Finding)</string>
+    <string name="aoa_desc">Precisão típica com kit CTE: 0,5–2 m. No AOSP não há IQ samples — esta aba estima ângulo pelo pico de RSSI enquanto você gira (soft-AoA).</string>
+    <string name="aoa_hint">Gire o aparelho: o ângulo do pico de RSSI ≈ direção de chegada</string>
+
+    <string name="uwb_title">UWB / Nearby Ranging</string>
+    <string name="uwb_desc">Precisão típica 10–30 cm (ToF). Requer chip UWB. No Raspberry Pi / AOSP genérico normalmente indisponível.</string>
+    <string name="uwb_refresh">Verificar hardware</string>
+
+    <string name="coded_title">Coded PHY · Long Range</string>
+    <string name="coded_desc">Escuta LE Coded (S=2/S=8) para ESP32 / nRF e outros com alcance longo. Devices comuns (fone/TV) costumam ficar em 1M.</string>
+
+    <string name="mqtt_title">MQTT · vários scanners (sala)</string>
+    <string name="mqtt_desc">Cada Raspberry publica o scan local. O app escolhe a sala do maior RSSI por MAC (room-level).</string>
+    <string name="mqtt_broker_hint">Broker MQTT (ex.: tcp://broker.hivemq.com:1883)</string>
+    <string name="mqtt_room_hint">Nome da sala deste scanner</string>
+    <string name="mqtt_scanner_hint">ID deste scanner (ex.: pi-1)</string>
+    <string name="mqtt_connect">Conectar</string>
+    <string name="mqtt_publish_scan">Publicar scan</string>
+</resources>

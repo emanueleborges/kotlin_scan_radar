@@ -1,0 +1,73 @@
+# BleRadar (Android) + workspace
+
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+output.json
+.vscode/
+
+# Keystore / secrets
+*.jks
+*.keystore
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Log / temp
+*.log
+*.tmp
+*.swp
+*~
+
+# NDK
+.externalNativeBuild/
+.cxx/
+obj/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated HTML mirrors (PDF is the deliverable)
+*.html
+!**/src/**/*.html
+
+# Large local dumps
+bugreport-*.zip

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sonar lab: ink + lime (não roxo / não cream) -->
+    <color name="ink">#FF07131A</color>
+    <color name="ink_elevated">#FF0C1F2A</color>
+    <color name="ink_line">#FF1A3A48</color>
+    <color name="mist">#FFB7C9D1</color>
+    <color name="paper">#FFF2F7F4</color>
+    <color name="lime">#FFB6F500</color>
+    <color name="lime_dim">#FF7AA600</color>
+    <color name="cyan">#FF3DE7C3</color>
+    <color name="amber">#FFFFB020</color>
+    <color name="danger">#FFFF5A5A</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="radar_bg">#FF051018</color>
+    <color name="radar_ring">#FF1E5A55</color>
+    <color name="radar_sweep">#663DE7C3</color>
+    <color name="radar_dot">#FFB6F500</color>
+    <color name="radar_dot_far">#FF3DE7C3</color>
+
+    <color name="primary">#FF0C1F2A</color>
+    <color name="primary_dark">#FF07131A</color>
+    <color name="on_primary">#FFB6F500</color>
+
+    <color name="proximity_very_near">#FFB6F500</color>
+    <color name="proximity_near">#FF3DE7C3</color>
+    <color name="proximity_mid">#FFFFB020</color>
+    <color name="proximity_far">#FF7A8F99</color>
+</resources>
